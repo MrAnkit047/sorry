@@ -1,0 +1,14 @@
+{
+  "name": "sorry-apology-page",
+  "version": "1.0.0",
+  "description": "A cute interactive apology page with mini-game, sound effects, and reply form",
+  "main": "sorry.html",
+  "scripts": {
+    "start": "npx -y serve .",
+    "dev": "npx -y serve .",
+    "serve": "npx -y serve ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
